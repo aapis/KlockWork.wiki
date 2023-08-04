@@ -7,3 +7,5 @@ ClockWork is a productivity app designed to help you remember things and answer 
 * When was that due?
 
 As someone who has struggled to answer those questions for my entire career and majority of my life, I sought to build a tool of my own.
+
+Send an email to prieber@duck.com if you want to be in the TestFlight beta group.

@@ -9,3 +9,7 @@ ClockWork (WIP name) is a productivity app designed to help you remember things 
 As someone who has struggled to answer those questions for my entire career and majority of my life, I sought to build a tool of my own.
 
 Send an email to prieber@duck.com if you want to be in the TestFlight beta group.
+
+## What's next?
+
+Read the [design documents](#), check out the [issues](https://github.com/aapis/ClockWork/issues), or read more about the [vision](#).

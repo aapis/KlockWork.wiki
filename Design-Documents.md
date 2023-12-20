@@ -2,3 +2,22 @@ Upcoming feature planning documents. These will be migrated to other pages as fe
 
 ## [Global search](#)
 
+This document doesn't represent the current state of global search which can be found on Dashboard. 
+
+### Required functionality
+
+* Plain text searches to find all matches for a given term (sample search term: _completed today_)
+* Custom search language to allow users to inspect connections between specific entities (sample search term: _@job.jid=1_)
+* A new global widget found on each page which provides the same deep searching capabilities as on the Dashboard
+* Advanced search options, the ability to select specific pieces of data to search.
+
+#### Rules: Plain text searches
+
+* Anything longer than 2 characters
+* Searches all supported entities (Job, Task, Record, Note, Project, Company), each one should define the fields that can be searched.
+
+#### Rules: Custom search language
+
+* Syntax for custom searches, similar to `@entity.columnName=value`
+* Syntax parser to convert the custom search syntax into a list of search results
+* 

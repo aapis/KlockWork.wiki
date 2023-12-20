@@ -1,6 +1,6 @@
 Upcoming feature planning documents. These will be migrated to other pages as features are released.
 
-## [Global search](#)
+## Global search
 
 This document doesn't represent the current state of global search which can be found on Dashboard. 
 
@@ -20,4 +20,3 @@ This document doesn't represent the current state of global search which can be 
 
 * Syntax for custom searches, similar to `@entity.columnName=value`
 * Syntax parser to convert the custom search syntax into a list of search results
-* 

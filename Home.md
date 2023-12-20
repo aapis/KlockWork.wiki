@@ -12,4 +12,4 @@ Send an email to prieber@duck.com if you want to be in the TestFlight beta group
 
 ## What's next?
 
-Read the [design documents](https://github.com/aapis/ClockWork/wiki/Design-Documents), check out the [issues](https://github.com/aapis/ClockWork/issues), or read more about the [vision](#).
+Read the [design documents](https://github.com/aapis/ClockWork/wiki/Design-Documents), check out the [issues](https://github.com/aapis/ClockWork/issues), or read more about the [vision](https://github.com/aapis/ClockWork/wiki/Vision#why).

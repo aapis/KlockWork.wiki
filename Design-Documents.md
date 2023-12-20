@@ -10,6 +10,7 @@ This document doesn't represent the current state of global search which can be 
 * Custom search language to allow users to inspect connections between specific entities (sample search term: _@job.jid=1_)
 * A new global widget found on each page which provides the same deep searching capabilities as on the Dashboard
 * Advanced search options, the ability to select specific pieces of data to search.
+* Asynchronous
 
 #### Rules: Plain text searches
 

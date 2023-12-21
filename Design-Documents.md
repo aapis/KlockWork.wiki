@@ -10,7 +10,8 @@ This document doesn't represent the current state of global search which can be 
 * Custom search language to allow users to inspect connections between specific entities (sample search term: _@job.jid=1_)
 * A new global widget found on each page which provides the same deep searching capabilities as on the Dashboard
 * Advanced search options, the ability to select specific pieces of data to search.
-* Asynchronous
+* Asynchronous search capability
+* New folder/finder-style UI designed to allow you to see as much information about your searches as possible, and how everything is connected. The reasoning for this is that sometimes you may remember one tiny aspect of a larger item, so the app shows as it knows about a requested item.  Possibly useful information includes dates and times each record was altered, etc (more to come).
 
 #### Rules: Plain text searches
 

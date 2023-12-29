@@ -22,3 +22,19 @@ This document doesn't represent the current state of global search which can be 
 
 * Syntax for custom searches, similar to `@entity.columnName=value`
 * Syntax parser to convert the custom search syntax into a list of search results
+
+## Contextual Information
+
+This is more of an outline for how contextual information will be surfaced to the user than a specific feature.
+
+### Search widget
+
+Each entity type will relevant contextual information in the Inspector.
+
+#### Jobs
+
+* A list of the days on which child entities were created and updated
+
+#### Records
+
+* Other records posted that day

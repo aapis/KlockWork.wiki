@@ -9,8 +9,8 @@ related to Contoso to ever be shown on screen, and vice versa.
 
 ## Planning
 
-Detailed [here](https://github.com/aapis/ClockWork/wiki/Views#planning).
+Available since [beta-136](https://github.com/aapis/ClockWork/releases/tag/beta-136). Detailed [here](https://github.com/aapis/ClockWork/wiki/Views#planning).
 
 ## Privacy
 
-This mode allows you to hide content from prying eyes or screen recorders.
+Available since [beta-164](https://github.com/aapis/ClockWork/releases/tag/beta-164). This mode allows you to hide content from prying eyes or screen recorders.

@@ -24,8 +24,11 @@ Clicking the right arrow will add the job to your plan. You are then presented w
 If there are no Tasks or Notes associated with the Job, you can click the "Add a task/note to this job" button to create those resources. The [Global Interface Filter](#), once enabled, will only show resources that are directly associated with this Plan. The purpose of this feature is to customize your TODO list for the day and only include the items you believe you will actually accomplish, instead of giving you the whole list.
 
 Figure 1
+
 ![Figure 1](https://github.com/aapis/ClockWork/assets/899633/4063d5af-cd6c-4e0a-af03-da3e969a3abf)
+
 Figure 2
+
 ![Figure 2](https://github.com/aapis/ClockWork/assets/899633/6ebd9895-f3a2-43cf-a748-6da977d8c810)
 
 ## [Today](#)

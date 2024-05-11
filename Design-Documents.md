@@ -1,5 +1,9 @@
 Upcoming feature planning documents. These will be migrated to other pages as features are released.
 
+## Spotlight integration
+
+* Utilize https://developer.apple.com/documentation/corespotlight
+
 ## Global search
 
 This document doesn't represent the current state of global search which can be found on Dashboard. 

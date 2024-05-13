@@ -10,6 +10,13 @@ As someone who has struggled to answer those questions for my entire career and 
 
 Send an email to prieber@duck.com if you want to be in the TestFlight beta group.
 
+## First of all, what am I even looking at?
+
+I'm glad you asked! Since the initial App Store release is a beta, I haven't had time to make screens that explain everything in-app. In the mean time, have a look at the following docs covering the primary method for interacting with the app: Views and Entities.
+
+* [Views](https://github.com/aapis/KlockWork/wiki/Views)
+* [Entities](https://github.com/aapis/KlockWork/wiki/Entities)
+
 ## What's next?
 
 Read the [design documents](https://github.com/aapis/ClockWork/wiki/Design-Documents), check out the [issues](https://github.com/aapis/ClockWork/issues), or read more about the [vision](https://github.com/aapis/ClockWork/wiki/Vision#why).

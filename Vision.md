@@ -7,3 +7,5 @@ What I want to see:
 * What I'm working on now
 * What I was working on before
 * All associated artifacts like notes, tasks, projects, etc
+
+Future releases will develop new artifacts and new ways to connect them, as well as new ways to visualize and surface the connections.

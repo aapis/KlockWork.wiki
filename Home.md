@@ -22,7 +22,7 @@ As of [`1.3.171`](https://github.com/aapis/KlockWork/releases/tag/release%2F1.3.
 
 <img width="415" alt="Screenshot 2024-05-17 at 9 11 15 AM" src="https://github.com/aapis/KlockWork/assets/899633/9b82b0b1-9546-4e0f-ad7c-24adaced525d">
 
-This particular widget will check items off if you've already completed them.
+This particular widget will check off items you've already completed for you.
 
 ## What's next?
 

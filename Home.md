@@ -1,6 +1,6 @@
 ## Overview
 
-ClockWork (WIP name) is a productivity app designed to help you remember things and answer questions like:
+KlockWork is a productivity app designed to help you remember things and answer questions like:
 
 * What was I working on yesterday?
 * What am I supposed to be doing now?
@@ -12,7 +12,7 @@ Send an email to prieber@duck.com if you want to be in the TestFlight beta group
 
 ## First of all, what am I even looking at?
 
-I'm glad you asked! Since the initial App Store release is a beta, I haven't had time to make screens that explain everything in-app. In the mean time, have a look at the following docs covering the primary method for interacting with the app: Views and Entities.
+I'm glad you asked! Since the initial App Store release is pretty early in the app's dev cycle, I haven't had time to make screens that explain everything in-app. In the mean time, have a look at the following docs covering the primary method for interacting with the app: Views and Entities.
 
 * [Views](https://github.com/aapis/KlockWork/wiki/Views)
 * [Entities](https://github.com/aapis/KlockWork/wiki/Entities)

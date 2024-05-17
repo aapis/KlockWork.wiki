@@ -41,3 +41,17 @@ The [Today view](#), which functions as your primary interface for data entry. H
 2. Grouped by Job. Records are sorted in chronologic/reverse chronologic order but grouped by Job to make it easier to see how much time you spent on each Job.
 3. Summarized. This is essentially a placeholder for a future (on-device only!) AI-powered list of records the system thinks are the most important/relevant for a given day. As of `beta-155` this view is simply a list of the records that contain more than 100 characters and are considered more important because they contain more information.
 4. Today's events. This calendar view doesn't currently represent Records, but calendar events. A future release will plot Records and calendar events on a modified version of this view, the purpose being to show you what you were doing over the whole work day.
+
+### CLI Mode
+
+This mode allows you to interact with KlockWork in a manner similar to operating a dumb terminal. However, this mode is NOT a terminal emulator nor is it attempting to be as full featured as one. It is mainly an alternative UI for people who enjoy that kind of workflow.
+
+<img width="1131" alt="Screenshot 2024-05-17 at 9 04 51 AM" src="https://github.com/aapis/KlockWork/assets/899633/5982a942-6936-4048-9b7d-ac8043103a01">
+
+*Supported Commands*
+
+* `@session.job={}` - Sets the current job
+* `@inspect.job={}` - Inspect a specific job within the sidebar search widget
+* `@inspect.company={}` - Inspect a specific company within the sidebar search widget
+
+More supported commands are coming, I just don't think the implementation is good enough to warrant implementing all possible commands (yet).

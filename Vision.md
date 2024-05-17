@@ -8,4 +8,6 @@ What I want to see:
 * What I was working on before
 * All associated artifacts like notes, tasks, projects, etc
 
+For me, this has always meant having as much information in front of me as possible. I need to see the list of things I've been working on to help jog my memory (yes, even and especially mid-task; ADHD is a hell of a drug), hence the Today view. Notes and Tasks were added to make sure I have all the context I need while working through complicated or difficult problems.
+
 Future releases will develop new artifacts and new ways to connect them, as well as new ways to visualize and surface the connections.

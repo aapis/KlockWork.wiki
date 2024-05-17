@@ -5,6 +5,7 @@ KlockWork is a productivity app designed to help you remember things and answer 
 * What was I working on yesterday?
 * What am I supposed to be doing now?
 * When was that due?
+* Did I properly sanitize my daily timesheet to remove all "inappropriate" words?
 
 As someone who has struggled to answer those questions for my entire career and majority of my life, I sought to build a tool of my own.
 

@@ -17,6 +17,12 @@ I'm glad you asked! Since the initial App Store release is pretty early in the a
 * [Views](https://github.com/aapis/KlockWork/wiki/Views)
 * [Entities](https://github.com/aapis/KlockWork/wiki/Entities)
 
+As of `1.3.171` you'll see an "Introduction to KlockWork" widget on your dashboard. This is the first of many educational pages and widgets that will help you understand how to get the most out of the app.
+
+<img width="415" alt="Screenshot 2024-05-17 at 9 11 15 AM" src="https://github.com/aapis/KlockWork/assets/899633/9b82b0b1-9546-4e0f-ad7c-24adaced525d">
+
+This particular widget will check items off if you've already completed them.
+
 ## What's next?
 
 Read the [design documents](https://github.com/aapis/ClockWork/wiki/Design-Documents), check out the [issues](https://github.com/aapis/ClockWork/issues), or read more about the [vision](https://github.com/aapis/ClockWork/wiki/Vision#why).
